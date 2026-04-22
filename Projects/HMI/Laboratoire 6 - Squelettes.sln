@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Squelettes", "Squelettes", "{0240976B-5224-73EE-1101-B9D263E69B7E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "RPi", "RPi", "{26B77F58-8FC7-6DAF-8453-D2343AE58F26}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AvaloniaCombat", "Squelettes\RPi\AvaloniaCombat\AvaloniaCombat.csproj", "{6E9D59F9-2637-0C79-522F-0D0CB21D561B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6E9D59F9-2637-0C79-522F-0D0CB21D561B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E9D59F9-2637-0C79-522F-0D0CB21D561B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E9D59F9-2637-0C79-522F-0D0CB21D561B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E9D59F9-2637-0C79-522F-0D0CB21D561B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{26B77F58-8FC7-6DAF-8453-D2343AE58F26} = {0240976B-5224-73EE-1101-B9D263E69B7E}
+		{6E9D59F9-2637-0C79-522F-0D0CB21D561B} = {26B77F58-8FC7-6DAF-8453-D2343AE58F26}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BD84B20D-E46B-4266-A6D8-6F290DE865F0}
+	EndGlobalSection
+EndGlobal
